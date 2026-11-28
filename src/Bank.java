@@ -4,6 +4,7 @@ public class Bank {
     private String username;
     private double balance;
 
+
     public Bank(int userId, long ibanNum, String username , double balance) {
         this.userId = userId;
         this.ibanNum = ibanNum;
